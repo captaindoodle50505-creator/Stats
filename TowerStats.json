@@ -15387,8 +15387,8 @@
                 "Damage": 155000,
                 "Cooldown": 8
 				
-            },
-			    "Tester Freddy": {
+   },
+    "Tester Freddy": {
         "Type": "Bennet",
         "Image": "rbxassetid://111732496437579",
         "Rarity": "Nightmare",
