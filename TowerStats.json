@@ -15387,43 +15387,6 @@
                 "Damage": 155000,
                 "Cooldown": 8
 				
- },
-    "Tester Freddy": {
-        "Type": "Single",
-        "Image": "rbxassetid://111732496437579",
-        "Rarity": "Nightmare",
-        "PlacePrice": 67,
-        "Max": 3,
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Offset": -1.4,
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 999,
-                "Damage": 999,
-                "Cooldown": 999
-            },
-            {
-                "Price": 999,
-                "Range": 999,
-                "Damage": 999,
-                "Cooldown": 999
-            },
-            {
-                "Price": 999,
-                "Range": 999,
-                "Damage": 999,
-                "Cooldown": 999
-            },
-            {
-                "Price": 999,
-                "Range": 999,
-                "Damage": 999,
-                "Cooldown": 999
             }
         ]
     },
