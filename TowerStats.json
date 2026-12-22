@@ -512,7 +512,7 @@
             "Y": 0,
             "Z": 0
         },
-        "Offset": 1,
+        "Offset": 0.3,
         "Upgrades": [
             {
                 "Price": 0,
