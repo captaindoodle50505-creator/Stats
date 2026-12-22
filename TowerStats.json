@@ -501,6 +501,45 @@
             }
         ]
     },
+	 "Ball Guy": {
+        "Type": "AOE",
+        "Image": "rbxassetid://93266318844907",
+        "Rarity": "Nightmare",
+        "PlacePrice": 500,
+        "Max": 5,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": -0.2,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 5,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 20000,
+                "Range": 17,
+                "Damage": 10,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 25000,
+                "Range": 20,
+                "Damage": 20,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 30000,
+                "Range": 22,
+                "Damage": 35,
+                "Cooldown": 0.05
+            }
+        ]
+    },
     "Shadow Freddy": {
         "Type": "AOE",
         "Image": "rbxassetid://17270065249",
