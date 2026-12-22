@@ -15388,6 +15388,45 @@
             }
         ]
     },
+	  "Bad Hair Day Bennet": {
+        "Type": "Single",
+        "Image": "rbxassetid://135110668404366",
+        "Rarity": "Secret",
+        "PlacePrice": 4500,
+        "Max": 8,
+        "Offset": 0.3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 25,
+                "Damage": 500,
+                "Cooldown": 3
+            },
+            {
+                "Price": 5000,
+                "Range": 28,
+                "Damage": 750,
+                "Cooldown": 2.7
+            },
+            {
+                "Price": 7500,
+                "Range": 30,
+                "Damage": 1000,
+                "Cooldown": 2.5
+            },
+            {
+                "Price": 12500,
+                "Range": 35,
+                "Damage": 1250,
+                "Cooldown": 2
+            }
+        ]
+    },
     "The Glitched": {
         "Type": "Nuke",
         "Image": "rbxassetid://103032877502508",
