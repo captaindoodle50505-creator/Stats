@@ -15465,6 +15465,59 @@
             }
         ]
     },
+	 "Bearbot": {
+        "Type": "Triple Boost",
+        "Image": "rbxassetid://112371144912605",
+        "Rarity": "Secret",
+        "PlacePrice": 500,
+        "Offset": 0,
+        "Max": 3,
+        "Passive": {"Name": "Failed Suggestion", "Description": "Buffs all stats by 75%"},
+        "NoEnemyAttack": true,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 25,
+                "Damage": 0,
+                "Cooldown": 1,
+                "CooldownBoost": 0.7,
+                "DamageBoost": 1.4,
+                "RangeBoost": 1.4
+            },
+            {
+                "Price": 1500,
+                "Range": 25,
+                "Damage": 0,
+                "Cooldown": 1,
+                "CooldownBoost": 0.6,
+                "DamageBoost": 1.5,
+                "RangeBoost": 1.5
+            },
+            {
+                "Price": 1750,
+                "Range": 25,
+                "Damage": 0,
+                "Cooldown": 1,
+                "CooldownBoost": 0.5,
+                "DamageBoost": 1.6,
+                "RangeBoost": 1.6
+            },
+            {
+                "Price": 2000,
+                "Range": 35,
+                "Damage": 0,
+                "Cooldown": 1,
+                "CooldownBoost": 0.4,
+                "DamageBoost": 1.6,
+                "RangeBoost": 1.6
+            }
+        ]
+    },
     "The Glitched": {
         "Type": "Nuke",
         "Image": "rbxassetid://103032877502508",
