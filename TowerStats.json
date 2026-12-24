@@ -15513,8 +15513,8 @@
                 "Damage": 0,
                 "Cooldown": 1,
                 "CooldownBoost": 0.4,
-                "DamageBoost": 1.6,
-                "RangeBoost": 1.6
+                "DamageBoost": 1.7,
+                "RangeBoost": 1.7
             }
         ]
     },
