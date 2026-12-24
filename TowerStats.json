@@ -15393,7 +15393,7 @@
         "Image": "rbxassetid://135110668404366",
         "Rarity": "Secret",
         "PlacePrice": 4500,
-        "Max": 8,
+        "Max": 4,
         "Offset": 0.3,
         "hitboxOffset": {
             "X": 0,
@@ -15432,7 +15432,7 @@
         "Image": "rbxassetid://106455073941907",
         "Rarity": "Nightmare",
         "PlacePrice": 10000,
-        "Max": 1,
+        "Max": 2,
         "hitboxOffset": {
             "X": 0,
             "Y": 0,
@@ -15471,7 +15471,7 @@
         "Rarity": "Secret",
         "PlacePrice": 500,
         "Offset": 0,
-        "Max": 3,
+        "Max": 1,
         "Passive": {"Name": "Failed Suggestion", "Description": "Buffs all stats by 75%"},
         "NoEnemyAttack": true,
         "hitboxOffset": {
@@ -15523,7 +15523,7 @@
         "Image": "rbxassetid://97317699081393",
         "Rarity": "Nightmare",
         "PlacePrice": 150,
-        "Max": 8,
+        "Max": 1,
         "Offset": 0.3,
         "hitboxOffset": {
             "X": 0,
