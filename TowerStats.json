@@ -15518,6 +15518,45 @@
             }
         ]
     },
+	 "Spongebot": {
+        "Type": "Lazer",
+        "Image": "rbxassetid://97317699081393",
+        "Rarity": "Nightmare",
+        "PlacePrice": 150,
+        "Max": 8,
+        "Offset": 0.3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 50,
+                "Damage": 9999,
+                "Cooldown": 15
+            },
+            {
+                "Price": 350,
+                "Range": 60,
+                "Damage": 9999,
+                "Cooldown": 10
+            },
+            {
+                "Price": 550,
+                "Range": 70,
+                "Damage": 9999,
+                "Cooldown": 8
+            },
+            {
+                "Price": 12500,
+                "Range": 100,
+                "Damage": 99999,
+                "Cooldown": 5
+            }
+        ]
+    },
     "The Glitched": {
         "Type": "Nuke",
         "Image": "rbxassetid://103032877502508",
