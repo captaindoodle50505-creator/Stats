@@ -15427,6 +15427,45 @@
             }
         ]
     },
+	  "Endless Cycle Of Death": {
+        "Type": "Single",
+        "Image": "rbxassetid://100138519554044",
+        "Rarity": "Secret",
+        "PlacePrice": 7500,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0.25,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 25,
+                "Damage": 85,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 5500,
+                "Range": 28,
+                "Damage": 100,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 7500,
+                "Range": 32,
+                "Damage": 125,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 9000,
+                "Range": 35,
+                "Damage": 150,
+                "Cooldown": 0.05
+            }
+        ]
+    },
 	  "Bad Hair Day Bennet": {
         "Type": "Single",
         "Image": "rbxassetid://135110668404366",
