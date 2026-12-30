@@ -15466,6 +15466,166 @@
             }
         ]
     },
+	 "Golden Toy Freddy": {
+        "Type": "Single",
+        "Image": "rbxassetid://139419872416989",
+        "Rarity": "Rare",
+        "PlacePrice": 1500,
+        "Max": 1,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0.3,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 25,
+                "Damage": 3500,
+                "Cooldown": 8
+            },
+            {
+                "Price": 3500,
+                "Range": 30,
+                "Damage": 4000,
+                "Cooldown": 8
+            },
+            {
+                "Price": 4500,
+                "Range": 33,
+                "Damage": 4500,
+                "Cooldown": 6
+            },
+            {
+                "Price": 5500,
+                "Range": 35,
+                "Damage": 5000,
+                "Cooldown": 5
+            }
+        ]
+    },
+	  "Educational Endo": {
+        "Type": "Single",
+        "Image": "rbxassetid://118413660515431",
+        "Rarity": "Epic",
+        "PlacePrice": 450,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": -0.5,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 50,
+                "Cooldown": 0.3
+            },
+            {
+                "Price": 1000,
+                "Range": 18,
+                "Damage": 65,
+                "Cooldown": 0.3
+            },
+            {
+                "Price": 1200,
+                "Range": 22,
+                "Damage": 75,
+                "Cooldown": 0.3
+            },
+            {
+                "Price": 1600,
+                "Range": 25,
+                "Damage": 80,
+                "Cooldown": 0.3
+            }
+        ]
+    },
+	 "FredTrap": {
+        "Type": "Pierce",
+        "Image": "rbxassetid://105055962631540",
+        "Rarity": "Mythic",
+        "PlacePrice": 5000,
+        "Max": 1,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 2500,
+                "Cooldown": 1
+            },
+            {
+                "Price": 3000,
+                "Range": 15,
+                "Damage": 3000,
+                "Cooldown": 0.95
+            },
+            {
+                "Price": 4000,
+                "Range": 20,
+                "Damage": 3500,
+                "Cooldown": 0.9
+            },
+            {
+                "Price": 5000,
+                "Range": 35,
+                "Damage": 4500,
+                "Cooldown": 0.6
+            }
+        ]
+    },
+	  "Emerald Freddy": {
+        "Type": "Splash",
+        "Image": "rbxassetid://103278083030626",
+        "Rarity": "Nightmare",
+        "PlacePrice": 12500,
+		"Passive": {"Name": "Forget That You Saw Me", "Description": "Slows Enemies Each Attack By 45%"},
+        "Max": 1,
+        "Offset": 0,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 25,
+                "Damage": 15000,
+                "Cooldown": 3
+				"Slow": 0.45
+            },
+            {
+                "Price": 7000,
+                "Range": 30,
+                "Damage": 17500,
+                "Cooldown": 2.5
+				"Slow": 0.45
+            },
+            {
+                "Price": 10000,
+                "Range": 35,
+                "Damage": 20000,
+                "Cooldown": 2
+				"Slow": 0.45
+            },
+            {
+                "Price": 15000,
+                "Range": 45,
+                "Damage": 22500,
+                "Cooldown": 1.5
+				"Slow": 0.45
+            }
+        ]
+    },
 	  "Bad Hair Day Bennet": {
         "Type": "Single",
         "Image": "rbxassetid://135110668404366",
