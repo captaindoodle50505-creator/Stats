@@ -15779,7 +15779,8 @@
                 "WalkSpeed": 12,
                 "Amount": 1,
                 "Unit": "Train",
-                "Offset": -2
+                "Offset": -2,
+				"SummonRange": 0
             },
             {
                 "Price": 1500,
@@ -15791,7 +15792,8 @@
                 "WalkSpeed": 12,
                 "Amount": 1,
                 "Unit": "Train",
-                "Offset": 0
+                "Offset": 0,
+				"SummonRange": 0
             },
             {
                 "Price": 2000,
@@ -15803,7 +15805,8 @@
                 "WalkSpeed": 12,
                 "Amount": 1,
                 "Unit": "Train",
-                "Offset": -2
+                "Offset": -2,
+				"SummonRange": 0
             },
             {
                 "Price": 3000,
@@ -15815,7 +15818,8 @@
                 "WalkSpeed": 12,
                 "Amount": 1,
                 "Unit": "Train",
-                "Offset": -2
+                "Offset": -2,
+				"SummonRange": 0
             }
         ]
     },
