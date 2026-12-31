@@ -11179,7 +11179,7 @@
     },
     "Fan": {
         "Type": "Cone AOE + Slow",
-        "Image": "rbxassetid://136136417400054",
+        "Image": "rbxassetid://100305825200075",
         "Rarity": "Secret",
         "PlacePrice": 250,
         "Offset": -1,
@@ -15758,7 +15758,7 @@
     },
 	  "Conductor Freddy": {
         "Type": "Single",
-        "Image": "rbxassetid://18673468864",
+        "Image": "rbxassetid://76102050204117",
         "Rarity": "Secret",
         "PlacePrice": 550,
         "Max": 1,
