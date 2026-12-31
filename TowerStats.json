@@ -15756,6 +15756,69 @@
             }
         ]
     },
+	  "Conductor Freddy": {
+        "Type": "Single",
+        "Image": "rbxassetid://18673468864",
+        "Rarity": "Secret",
+        "PlacePrice": 550,
+        "Max": 1,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 20,
+                "Damage": 320,
+                "Cooldown": 0.25,
+                "SummonTime": 30,
+                "Health": 20,
+                "WalkSpeed": 12,
+                "Amount": 1,
+                "Unit": "Train",
+                "Offset": -2,
+            },
+            {
+                "Price": 1500,
+                "Range": 23,
+                "Damage": 380,
+                "Cooldown": 0.25,
+                "SummonTime": 30,
+                "Health": 30,
+                "WalkSpeed": 12,
+                "Amount": 1,
+                "Unit": "Train",
+                "Offset": 0,
+            },
+            {
+                "Price": 2000,
+                "Range": 26,
+                "Damage": 440,
+                "Cooldown": 0.25,
+                "SummonTime": 30,
+                "Health": 50,
+                "WalkSpeed": 12,
+                "Amount": 1,
+                "Unit": "Train",
+                "Offset": -2,
+            },
+            {
+                "Price": 3000,
+                "Range": 30,
+                "Damage": 500,
+                "Cooldown": 0.25,
+                "SummonTime": 30,
+                "Health": 75,
+                "WalkSpeed": 12,
+                "Amount": 1,
+                "Unit": "Train",
+                "Offset": -2,
+            }
+        ]
+    },
 	 "Spongebot": {
         "Type": "Lazer",
         "Image": "rbxassetid://97317699081393",
