@@ -15748,7 +15748,7 @@
     },
 	  "Conductor Freddy": {
         "Type": "Single",
-        "Image": "rbxassetid://85970917347472",
+        "Image": "rbxassetid://87885797040005",
         "Rarity": "Nightmare",
         "PlacePrice": 550,
         "Max": 1,
@@ -15815,7 +15815,7 @@
     },
 	"Phantom Bonnie": {
         "Type": "Cone AOE + Passive",
-        "Image": "rbxassetid://93218405793863",
+        "Image": "rbxassetid://91999952878045",
         "Rarity": "Nightmare",
         "PlacePrice": 4650,
         "Offset": 0.75,
