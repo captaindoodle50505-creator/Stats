@@ -15832,32 +15832,28 @@
                 "Range": 28,
                 "Damage": 3500,
                 "Cooldown": 3,
-                "Slow": 0,
-                "SlowTime": 0.5
+                "Stun": 0.5
             },
             {
                 "Price": 50000,
                 "Range": 31,
                 "Damage": 5500,
                 "Cooldown": 2.5,
-                "Slow": 0,
-                "SlowTime": 0.5
+                "Stun": 0.5
             },
             {
                 "Price": 57000,
                 "Range": 35,
                 "Damage": 6500,
                 "Cooldown": 2,
-                "Slow": 0,
-                "SlowTime": 0.5
+                "Stun": 0.5
             },
             {
                 "Price": 64000,
                 "Range": 38,
                 "Damage": 7450,
                 "Cooldown": 1.5,
-                "Slow": 0,
-                "SlowTime": 0.5
+                "Stun": 0.5
             }
         ]
     },
