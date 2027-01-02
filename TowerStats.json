@@ -8680,54 +8680,6 @@
             }
         ]
     },
-    "Dark Knight Puppet": {
-        "Type": "AOE + Passive",
-        "Image": "rbxassetid://86604943457071",
-        "Rarity": "Apex",
-        "PlacePrice": 70000,
-        "Offset": 0,
-        "Max": 2,
-        "Passive": {"Name": "Equinox", "Description": "Every 3rd attack deals 400% damage and applies 60% Anti-Regen for 3 seconds. Does +1% damage per enemy within range."},
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 25,
-                "Damage": 16250,
-                "Cooldown": 2,
-                "Bleed": 0.4,
-                "BleedTime": 3
-            },
-            {
-                "Price": 80000,
-                "Range": 30,
-                "Damage": 19500,
-                "Cooldown": 2,
-                "Bleed": 0.4,
-                "BleedTime": 3
-            },
-            {
-                "Price": 90000,
-                "Range": 32,
-                "Damage": 22750,
-                "Cooldown": 2,
-                "Bleed": 0.4,
-                "BleedTime": 3
-            },
-            {
-                "Price": 100000,
-                "Range": 35,
-                "Damage": 27000,
-                "Cooldown": 2,
-                "Bleed": 0.4,
-                "BleedTime": 3
-            }
-        ]
-    },
     "The King": {
         "Type": "Pierce Spread",
         "Image": "rbxassetid://95564353539990",
@@ -15756,10 +15708,48 @@
             }
         ]
     },
+	 "Dark Knight Puppet": {
+        "Type": "Pierce",
+        "Image": "rbxassetid://114800067108352",
+        "Rarity": "Nightmare",
+        "PlacePrice": 40000,
+        "Max": 1,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 35,
+                "Damage": 30000,
+                "Cooldown": 3
+            },
+            {
+                "Price": 45000,
+                "Range": 38,
+                "Damage": 35000,
+                "Cooldown": 3
+            },
+            {
+                "Price": 50000,
+                "Range": 42,
+                "Damage": 40000,
+                "Cooldown": 2
+            },
+            {
+                "Price": 55000,
+                "Range": 45,
+                "Damage": 45000,
+                "Cooldown": 2
+            }
+        ]
+    },
 	  "Conductor Freddy": {
         "Type": "Single",
         "Image": "rbxassetid://76102050204117",
-        "Rarity": "Secret",
+        "Rarity": "Nightmare",
         "PlacePrice": 550,
         "Max": 1,
         "hitboxOffset": {
@@ -15823,6 +15813,55 @@
             }
         ]
     },
+	"Phantom Bonnie": {
+        "Type": "Cone AOE + Passive",
+        "Image": "rbxassetid://93218405793863",
+        "Rarity": "Nightmare",
+        "PlacePrice": 4650,
+        "Offset": 0.75,
+        "Max": 2,
+        "Passive": {"Name": "Ventilation Error", "Description": "Every attack from Phantom Bonnie stuns Enemies For 0.5 Seconds"},
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 28,
+                "Damage": 3500,
+                "Cooldown": 3,
+                "Slow": 0,
+                "SlowTime": 0.5
+            },
+            {
+                "Price": 50000,
+                "Range": 31,
+                "Damage": 5500,
+                "Cooldown": 2.5,
+                "Slow": 0,
+                "SlowTime": 0.5
+            },
+            {
+                "Price": 57000,
+                "Range": 35,
+                "Damage": 6500,
+                "Cooldown": 2,
+                "Slow": 0,
+                "SlowTime": 0.5
+            },
+            {
+                "Price": 64000,
+                "Range": 38,
+                "Damage": 7450,
+                "Cooldown": 1.5,
+                "Slow": 0,
+                "SlowTime": 0.5
+            }
+        ]
+    },
+
 	 "Spongebot": {
         "Type": "Lazer",
         "Image": "rbxassetid://97317699081393",
